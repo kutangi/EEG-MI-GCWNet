@@ -1,0 +1,9 @@
+numpy==1.26.3
+scikit-learn==1.6.0
+einops==0.8.0
+matplotlib==3.8.2
+matplotlib-inline==0.1.6
+scipy==1.14.1
+Braindecode==0.4.8
+mne==1.8.0
+#torch

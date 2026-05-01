@@ -1,0 +1,578 @@
+
+Training on subject 1
+Subject: 1 | Run: 1 | Time: 4.4 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8918
+Subject: 1 | Run: 2 | Time: 4.4 min | Acc: 0.9062 | Kappa: 0.8750 | F1: 0.9060
+Subject: 1 | Run: 3 | Time: 4.4 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9095
+Subject: 1 | Run: 4 | Time: 4.4 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9094
+Subject: 1 | Run: 5 | Time: 4.4 min | Acc: 0.9236 | Kappa: 0.8981 | F1: 0.9232
+Subject: 1 | Run: 6 | Time: 4.0 min | Acc: 0.9132 | Kappa: 0.8843 | F1: 0.9129
+Subject: 1 | Run: 7 | Time: 4.4 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9098
+Subject: 1 | Run: 8 | Time: 4.0 min | Acc: 0.9062 | Kappa: 0.8750 | F1: 0.9058
+Subject: 1 | Run: 9 | Time: 4.2 min | Acc: 0.9167 | Kappa: 0.8889 | F1: 0.9164
+Subject: 1 | Run: 10 | Time: 4.0 min | Acc: 0.9062 | Kappa: 0.8750 | F1: 0.9062
+----------
+Subject: 1 | Best Run: 5 | Time: 42.5 min
+Best Acc: 0.9236 | Avg Acc: 0.9094 ± 0.0077
+Best Kappa: 0.8981 | Avg Kappa: 0.8792 ± 0.0102
+Best F1: 0.9232 | Avg F1: 0.9091 ± 0.0077
+----------
+
+Training on subject 2
+Subject: 2 | Run: 1 | Time: 4.4 min | Acc: 0.7118 | Kappa: 0.6157 | F1: 0.7120
+Subject: 2 | Run: 2 | Time: 4.4 min | Acc: 0.7500 | Kappa: 0.6667 | F1: 0.7487
+Subject: 2 | Run: 3 | Time: 4.0 min | Acc: 0.7535 | Kappa: 0.6713 | F1: 0.7565
+Subject: 2 | Run: 4 | Time: 4.0 min | Acc: 0.7569 | Kappa: 0.6759 | F1: 0.7531
+Subject: 2 | Run: 5 | Time: 4.0 min | Acc: 0.7396 | Kappa: 0.6528 | F1: 0.7329
+Subject: 2 | Run: 6 | Time: 4.0 min | Acc: 0.7396 | Kappa: 0.6528 | F1: 0.7368
+Subject: 2 | Run: 7 | Time: 4.2 min | Acc: 0.7431 | Kappa: 0.6574 | F1: 0.7446
+Subject: 2 | Run: 8 | Time: 4.0 min | Acc: 0.7257 | Kappa: 0.6343 | F1: 0.7256
+Subject: 2 | Run: 9 | Time: 4.3 min | Acc: 0.7326 | Kappa: 0.6435 | F1: 0.7328
+Subject: 2 | Run: 10 | Time: 3.9 min | Acc: 0.7153 | Kappa: 0.6204 | F1: 0.7193
+----------
+Subject: 2 | Best Run: 4 | Time: 41.2 min
+Best Acc: 0.7569 | Avg Acc: 0.7368 ± 0.0146
+Best Kappa: 0.6759 | Avg Kappa: 0.6491 ± 0.0195
+Best F1: 0.7531 | Avg F1: 0.7362 ± 0.0139
+----------
+
+Training on subject 3
+Subject: 3 | Run: 1 | Time: 4.5 min | Acc: 0.9236 | Kappa: 0.8981 | F1: 0.9242
+Subject: 3 | Run: 2 | Time: 4.4 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9515
+Subject: 3 | Run: 3 | Time: 4.0 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9515
+Subject: 3 | Run: 4 | Time: 4.4 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9447
+Subject: 3 | Run: 5 | Time: 4.4 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9512
+Subject: 3 | Run: 6 | Time: 4.1 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9516
+Subject: 3 | Run: 7 | Time: 4.1 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9383
+Subject: 3 | Run: 8 | Time: 4.2 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9481
+Subject: 3 | Run: 9 | Time: 4.2 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9446
+Subject: 3 | Run: 10 | Time: 4.3 min | Acc: 0.9410 | Kappa: 0.9213 | F1: 0.9413
+----------
+Subject: 3 | Best Run: 2 | Time: 42.6 min
+Best Acc: 0.9514 | Avg Acc: 0.9444 ± 0.0084
+Best Kappa: 0.9352 | Avg Kappa: 0.9259 ± 0.0111
+Best F1: 0.9515 | Avg F1: 0.9447 ± 0.0082
+----------
+
+Training on subject 4
+Subject: 4 | Run: 1 | Time: 4.4 min | Acc: 0.7847 | Kappa: 0.7130 | F1: 0.7848
+Subject: 4 | Run: 2 | Time: 4.5 min | Acc: 0.8438 | Kappa: 0.7917 | F1: 0.8426
+Subject: 4 | Run: 3 | Time: 4.4 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8747
+Subject: 4 | Run: 4 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8846
+Subject: 4 | Run: 5 | Time: 4.3 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8789
+Subject: 4 | Run: 6 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8853
+Subject: 4 | Run: 7 | Time: 4.7 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8854
+Subject: 4 | Run: 8 | Time: 6.7 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8781
+Subject: 4 | Run: 9 | Time: 5.4 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8705
+Subject: 4 | Run: 10 | Time: 4.0 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8737
+----------
+Subject: 4 | Best Run: 4 | Time: 47.3 min
+Best Acc: 0.8854 | Avg Acc: 0.8663 ± 0.0296
+Best Kappa: 0.8472 | Avg Kappa: 0.8218 ± 0.0394
+Best F1: 0.8846 | Avg F1: 0.8659 ± 0.0295
+----------
+
+Training on subject 5
+Subject: 5 | Run: 1 | Time: 4.4 min | Acc: 0.8090 | Kappa: 0.7454 | F1: 0.8052
+Subject: 5 | Run: 2 | Time: 4.4 min | Acc: 0.8229 | Kappa: 0.7639 | F1: 0.8237
+Subject: 5 | Run: 3 | Time: 4.4 min | Acc: 0.8299 | Kappa: 0.7731 | F1: 0.8280
+Subject: 5 | Run: 4 | Time: 4.4 min | Acc: 0.8299 | Kappa: 0.7731 | F1: 0.8302
+Subject: 5 | Run: 5 | Time: 4.3 min | Acc: 0.8333 | Kappa: 0.7778 | F1: 0.8305
+Subject: 5 | Run: 6 | Time: 4.3 min | Acc: 0.8368 | Kappa: 0.7824 | F1: 0.8358
+Subject: 5 | Run: 7 | Time: 4.4 min | Acc: 0.8229 | Kappa: 0.7639 | F1: 0.8206
+Subject: 5 | Run: 8 | Time: 4.0 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8109
+Subject: 5 | Run: 9 | Time: 4.1 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8109
+Subject: 5 | Run: 10 | Time: 4.0 min | Acc: 0.7951 | Kappa: 0.7269 | F1: 0.7896
+----------
+Subject: 5 | Best Run: 6 | Time: 42.9 min
+Best Acc: 0.8368 | Avg Acc: 0.8212 ± 0.0120
+Best Kappa: 0.7824 | Avg Kappa: 0.7616 ± 0.0159
+Best F1: 0.8358 | Avg F1: 0.8185 ± 0.0135
+----------
+
+Training on subject 6
+Subject: 6 | Run: 1 | Time: 4.4 min | Acc: 0.6910 | Kappa: 0.5880 | F1: 0.6896
+Subject: 6 | Run: 2 | Time: 4.4 min | Acc: 0.7118 | Kappa: 0.6157 | F1: 0.7113
+Subject: 6 | Run: 3 | Time: 4.0 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6818
+Subject: 6 | Run: 4 | Time: 4.0 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6830
+Subject: 6 | Run: 5 | Time: 4.0 min | Acc: 0.6736 | Kappa: 0.5648 | F1: 0.6721
+Subject: 6 | Run: 6 | Time: 4.0 min | Acc: 0.6701 | Kappa: 0.5602 | F1: 0.6679
+Subject: 6 | Run: 7 | Time: 4.4 min | Acc: 0.6701 | Kappa: 0.5602 | F1: 0.6688
+Subject: 6 | Run: 8 | Time: 4.1 min | Acc: 0.6771 | Kappa: 0.5694 | F1: 0.6747
+Subject: 6 | Run: 9 | Time: 4.4 min | Acc: 0.6736 | Kappa: 0.5648 | F1: 0.6737
+Subject: 6 | Run: 10 | Time: 4.4 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6852
+----------
+Subject: 6 | Best Run: 2 | Time: 42.3 min
+Best Acc: 0.7118 | Avg Acc: 0.6819 ± 0.0119
+Best Kappa: 0.6157 | Avg Kappa: 0.5759 ± 0.0159
+Best F1: 0.7113 | Avg F1: 0.6808 ± 0.0123
+----------
+
+Training on subject 7
+Subject: 7 | Run: 1 | Time: 4.5 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9444
+Subject: 7 | Run: 2 | Time: 4.4 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9584
+Subject: 7 | Run: 3 | Time: 4.2 min | Acc: 0.9618 | Kappa: 0.9491 | F1: 0.9618
+Subject: 7 | Run: 4 | Time: 4.4 min | Acc: 0.9653 | Kappa: 0.9537 | F1: 0.9653
+Subject: 7 | Run: 5 | Time: 4.4 min | Acc: 0.9653 | Kappa: 0.9537 | F1: 0.9653
+Subject: 7 | Run: 6 | Time: 4.0 min | Acc: 0.9653 | Kappa: 0.9537 | F1: 0.9654
+Subject: 7 | Run: 7 | Time: 4.1 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9514
+Subject: 7 | Run: 8 | Time: 4.2 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9549
+Subject: 7 | Run: 9 | Time: 4.4 min | Acc: 0.9618 | Kappa: 0.9491 | F1: 0.9618
+Subject: 7 | Run: 10 | Time: 4.2 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9478
+----------
+Subject: 7 | Best Run: 4 | Time: 42.8 min
+Best Acc: 0.9653 | Avg Acc: 0.9576 ± 0.0073
+Best Kappa: 0.9537 | Avg Kappa: 0.9435 ± 0.0097
+Best F1: 0.9653 | Avg F1: 0.9576 ± 0.0073
+----------
+
+Training on subject 8
+Subject: 8 | Run: 1 | Time: 4.5 min | Acc: 0.8299 | Kappa: 0.7731 | F1: 0.8288
+Subject: 8 | Run: 2 | Time: 4.4 min | Acc: 0.8611 | Kappa: 0.8148 | F1: 0.8594
+Subject: 8 | Run: 3 | Time: 4.0 min | Acc: 0.8611 | Kappa: 0.8148 | F1: 0.8590
+Subject: 8 | Run: 4 | Time: 4.4 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8753
+Subject: 8 | Run: 5 | Time: 4.4 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8768
+Subject: 8 | Run: 6 | Time: 4.1 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8796
+Subject: 8 | Run: 7 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8848
+Subject: 8 | Run: 8 | Time: 4.4 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8697
+Subject: 8 | Run: 9 | Time: 4.3 min | Acc: 0.8646 | Kappa: 0.8194 | F1: 0.8624
+Subject: 8 | Run: 10 | Time: 4.0 min | Acc: 0.8681 | Kappa: 0.8241 | F1: 0.8657
+----------
+Subject: 8 | Best Run: 7 | Time: 42.9 min
+Best Acc: 0.8854 | Avg Acc: 0.8674 ± 0.0146
+Best Kappa: 0.8472 | Avg Kappa: 0.8231 ± 0.0195
+Best F1: 0.8848 | Avg F1: 0.8662 ± 0.0150
+----------
+
+Training on subject 9
+Subject: 9 | Run: 1 | Time: 4.5 min | Acc: 0.9028 | Kappa: 0.8704 | F1: 0.9027
+Subject: 9 | Run: 2 | Time: 4.0 min | Acc: 0.9028 | Kappa: 0.8704 | F1: 0.9034
+Subject: 9 | Run: 3 | Time: 4.4 min | Acc: 0.8993 | Kappa: 0.8657 | F1: 0.8994
+Subject: 9 | Run: 4 | Time: 4.4 min | Acc: 0.8958 | Kappa: 0.8611 | F1: 0.8963
+Subject: 9 | Run: 5 | Time: 4.3 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8921
+Subject: 9 | Run: 6 | Time: 4.0 min | Acc: 0.8958 | Kappa: 0.8611 | F1: 0.8968
+Subject: 9 | Run: 7 | Time: 4.4 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8931
+Subject: 9 | Run: 8 | Time: 4.4 min | Acc: 0.8993 | Kappa: 0.8657 | F1: 0.8994
+Subject: 9 | Run: 9 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8861
+Subject: 9 | Run: 10 | Time: 4.4 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8756
+----------
+Subject: 9 | Best Run: 1 | Time: 43.4 min
+Best Acc: 0.9028 | Avg Acc: 0.8941 ± 0.0081
+Best Kappa: 0.8704 | Avg Kappa: 0.8588 ± 0.0108
+Best F1: 0.9027 | Avg F1: 0.8945 ± 0.0080
+----------
+
+Subject: 1   best_run: 5   acc: 0.9236   kappa: 0.8981   f1: 0.9232   avg_acc: 0.9094 ± 0.0077   avg_kappa: 0.8792 ± 0.0102   avg_f1: 0.9091 ± 0.0077
+Subject: 2   best_run: 4   acc: 0.7569   kappa: 0.6759   f1: 0.7531   avg_acc: 0.7368 ± 0.0146   avg_kappa: 0.6491 ± 0.0195   avg_f1: 0.7362 ± 0.0139
+Subject: 3   best_run: 2   acc: 0.9514   kappa: 0.9352   f1: 0.9515   avg_acc: 0.9444 ± 0.0084   avg_kappa: 0.9259 ± 0.0111   avg_f1: 0.9447 ± 0.0082
+Subject: 4   best_run: 4   acc: 0.8854   kappa: 0.8472   f1: 0.8846   avg_acc: 0.8663 ± 0.0296   avg_kappa: 0.8218 ± 0.0394   avg_f1: 0.8659 ± 0.0295
+Subject: 5   best_run: 6   acc: 0.8368   kappa: 0.7824   f1: 0.8358   avg_acc: 0.8212 ± 0.0120   avg_kappa: 0.7616 ± 0.0159   avg_f1: 0.8185 ± 0.0135
+Subject: 6   best_run: 2   acc: 0.7118   kappa: 0.6157   f1: 0.7113   avg_acc: 0.6819 ± 0.0119   avg_kappa: 0.5759 ± 0.0159   avg_f1: 0.6808 ± 0.0123
+Subject: 7   best_run: 4   acc: 0.9653   kappa: 0.9537   f1: 0.9653   avg_acc: 0.9576 ± 0.0073   avg_kappa: 0.9435 ± 0.0097   avg_f1: 0.9576 ± 0.0073
+Subject: 8   best_run: 7   acc: 0.8854   kappa: 0.8472   f1: 0.8848   avg_acc: 0.8674 ± 0.0146   avg_kappa: 0.8231 ± 0.0195   avg_f1: 0.8662 ± 0.0150
+Subject: 9   best_run: 1   acc: 0.9028   kappa: 0.8704   f1: 0.9027   avg_acc: 0.8941 ± 0.0081   avg_kappa: 0.8588 ± 0.0108   avg_f1: 0.8945 ± 0.0080
+Average of 9 subjects - best runs:
+Accuracy = 0.8688   Kappa = 0.8251   F1 Score = 0.8680
+Average of 9 subjects x 10 runs:
+Accuracy = 0.8532   Kappa = 0.8043   F1 Score = 0.8526
+
+
+Training on subject 1
+Subject: 1 | Run: 1 | Time: 4.5 min | Acc: 0.8993 | Kappa: 0.8657 | F1: 0.8994
+Subject: 1 | Run: 2 | Time: 4.4 min | Acc: 0.9201 | Kappa: 0.8935 | F1: 0.9203
+Subject: 1 | Run: 3 | Time: 4.8 min | Acc: 0.9167 | Kappa: 0.8889 | F1: 0.9163
+Subject: 1 | Run: 4 | Time: 5.5 min | Acc: 0.9410 | Kappa: 0.9213 | F1: 0.9410
+Subject: 1 | Run: 5 | Time: 9.0 min | Acc: 0.9236 | Kappa: 0.8981 | F1: 0.9231
+Early stopping at epoch 452 for subject 1, run 6
+Subject: 1 | Run: 6 | Time: 8.2 min | Acc: 0.9201 | Kappa: 0.8935 | F1: 0.9201
+Early stopping at epoch 464 for subject 1, run 7
+Subject: 1 | Run: 7 | Time: 8.4 min | Acc: 0.9271 | Kappa: 0.9028 | F1: 0.9264
+Early stopping at epoch 472 for subject 1, run 8
+Subject: 1 | Run: 8 | Time: 8.5 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9339
+Early stopping at epoch 474 for subject 1, run 9
+Subject: 1 | Run: 9 | Time: 8.5 min | Acc: 0.9306 | Kappa: 0.9074 | F1: 0.9305
+Subject: 1 | Run: 10 | Time: 8.8 min | Acc: 0.9271 | Kappa: 0.9028 | F1: 0.9270
+----------
+Subject: 1 | Best Run: 4 | Time: 70.7 min
+Best Acc: 0.9410 | Avg Acc: 0.9240 ± 0.0107
+Best Kappa: 0.9213 | Avg Kappa: 0.8986 ± 0.0143
+Best F1: 0.9410 | Avg F1: 0.9238 ± 0.0107
+----------
+
+Training on subject 2
+Subject: 2 | Run: 1 | Time: 8.8 min | Acc: 0.6597 | Kappa: 0.5463 | F1: 0.6625
+Subject: 2 | Run: 2 | Time: 8.7 min | Acc: 0.6736 | Kappa: 0.5648 | F1: 0.6764
+Early stopping at epoch 498 for subject 2, run 3
+Subject: 2 | Run: 3 | Time: 8.7 min | Acc: 0.6771 | Kappa: 0.5694 | F1: 0.6754
+Early stopping at epoch 451 for subject 2, run 4
+Subject: 2 | Run: 4 | Time: 7.9 min | Acc: 0.6701 | Kappa: 0.5602 | F1: 0.6696
+Early stopping at epoch 451 for subject 2, run 5
+Subject: 2 | Run: 5 | Time: 7.9 min | Acc: 0.6667 | Kappa: 0.5556 | F1: 0.6722
+Subject: 2 | Run: 6 | Time: 8.7 min | Acc: 0.6736 | Kappa: 0.5648 | F1: 0.6723
+Early stopping at epoch 451 for subject 2, run 7
+Subject: 2 | Run: 7 | Time: 7.9 min | Acc: 0.6493 | Kappa: 0.5324 | F1: 0.6355
+Subject: 2 | Run: 8 | Time: 8.8 min | Acc: 0.6667 | Kappa: 0.5556 | F1: 0.6657
+Subject: 2 | Run: 9 | Time: 8.8 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6846
+Early stopping at epoch 462 for subject 2, run 10
+Subject: 2 | Run: 10 | Time: 8.0 min | Acc: 0.6910 | Kappa: 0.5880 | F1: 0.6898
+----------
+Subject: 2 | Best Run: 10 | Time: 84.3 min
+Best Acc: 0.6910 | Avg Acc: 0.6712 ± 0.0112
+Best Kappa: 0.5880 | Avg Kappa: 0.5616 ± 0.0149
+Best F1: 0.6898 | Avg F1: 0.6704 ± 0.0140
+----------
+
+Training on subject 3
+Subject: 3 | Run: 1 | Time: 8.8 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9338
+Subject: 3 | Run: 2 | Time: 8.7 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9445
+Subject: 3 | Run: 3 | Time: 8.8 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9548
+Early stopping at epoch 489 for subject 3, run 4
+Subject: 3 | Run: 4 | Time: 6.0 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9444
+Subject: 3 | Run: 5 | Time: 4.3 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9477
+Subject: 3 | Run: 6 | Time: 4.7 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9338
+Early stopping at epoch 472 for subject 3, run 7
+Subject: 3 | Run: 7 | Time: 4.6 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9374
+Early stopping at epoch 451 for subject 3, run 8
+Subject: 3 | Run: 8 | Time: 4.4 min | Acc: 0.9306 | Kappa: 0.9074 | F1: 0.9309
+Early stopping at epoch 451 for subject 3, run 9
+Subject: 3 | Run: 9 | Time: 4.4 min | Acc: 0.9167 | Kappa: 0.8889 | F1: 0.9172
+Early stopping at epoch 486 for subject 3, run 10
+Subject: 3 | Run: 10 | Time: 4.7 min | Acc: 0.9236 | Kappa: 0.8981 | F1: 0.9235
+----------
+Subject: 3 | Best Run: 3 | Time: 59.4 min
+Best Acc: 0.9549 | Avg Acc: 0.9368 ± 0.0110
+Best Kappa: 0.9398 | Avg Kappa: 0.9157 ± 0.0146
+Best F1: 0.9548 | Avg F1: 0.9368 ± 0.0108
+----------
+
+Training on subject 4
+Subject: 4 | Run: 1 | Time: 4.4 min | Acc: 0.8264 | Kappa: 0.7685 | F1: 0.8269
+Subject: 4 | Run: 2 | Time: 4.3 min | Acc: 0.8576 | Kappa: 0.8102 | F1: 0.8580
+Subject: 4 | Run: 3 | Time: 4.3 min | Acc: 0.8576 | Kappa: 0.8102 | F1: 0.8570
+Subject: 4 | Run: 4 | Time: 4.3 min | Acc: 0.8646 | Kappa: 0.8194 | F1: 0.8645
+Subject: 4 | Run: 5 | Time: 4.3 min | Acc: 0.8819 | Kappa: 0.8426 | F1: 0.8818
+Subject: 4 | Run: 6 | Time: 4.3 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8750
+Early stopping at epoch 451 for subject 4, run 7
+Subject: 4 | Run: 7 | Time: 3.9 min | Acc: 0.8681 | Kappa: 0.8241 | F1: 0.8679
+Early stopping at epoch 452 for subject 4, run 8
+Subject: 4 | Run: 8 | Time: 3.9 min | Acc: 0.8681 | Kappa: 0.8241 | F1: 0.8678
+Early stopping at epoch 466 for subject 4, run 9
+Subject: 4 | Run: 9 | Time: 4.0 min | Acc: 0.8576 | Kappa: 0.8102 | F1: 0.8573
+Early stopping at epoch 454 for subject 4, run 10
+Subject: 4 | Run: 10 | Time: 5.0 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8711
+----------
+Subject: 4 | Best Run: 5 | Time: 42.9 min
+Best Acc: 0.8819 | Avg Acc: 0.8628 ± 0.0143
+Best Kappa: 0.8426 | Avg Kappa: 0.8171 ± 0.0191
+Best F1: 0.8818 | Avg F1: 0.8627 ± 0.0142
+----------
+
+Training on subject 5
+Subject: 5 | Run: 1 | Time: 8.8 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8152
+Early stopping at epoch 487 for subject 5, run 2
+Subject: 5 | Run: 2 | Time: 8.2 min | Acc: 0.8229 | Kappa: 0.7639 | F1: 0.8224
+Early stopping at epoch 456 for subject 5, run 3
+Subject: 5 | Run: 3 | Time: 3.9 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8155
+Subject: 5 | Run: 4 | Time: 4.3 min | Acc: 0.8229 | Kappa: 0.7639 | F1: 0.8224
+Early stopping at epoch 475 for subject 5, run 5
+Subject: 5 | Run: 5 | Time: 4.1 min | Acc: 0.8194 | Kappa: 0.7593 | F1: 0.8185
+Early stopping at epoch 460 for subject 5, run 6
+Subject: 5 | Run: 6 | Time: 4.0 min | Acc: 0.8403 | Kappa: 0.7870 | F1: 0.8393
+Early stopping at epoch 467 for subject 5, run 7
+Subject: 5 | Run: 7 | Time: 4.0 min | Acc: 0.8229 | Kappa: 0.7639 | F1: 0.8206
+Early stopping at epoch 462 for subject 5, run 8
+Subject: 5 | Run: 8 | Time: 4.0 min | Acc: 0.8090 | Kappa: 0.7454 | F1: 0.8069
+Early stopping at epoch 453 for subject 5, run 9
+Subject: 5 | Run: 9 | Time: 3.9 min | Acc: 0.8333 | Kappa: 0.7778 | F1: 0.8332
+Early stopping at epoch 471 for subject 5, run 10
+Subject: 5 | Run: 10 | Time: 4.1 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8144
+----------
+Subject: 5 | Best Run: 6 | Time: 49.3 min
+Best Acc: 0.8403 | Avg Acc: 0.8219 ± 0.0087
+Best Kappa: 0.7870 | Avg Kappa: 0.7625 ± 0.0115
+Best F1: 0.8393 | Avg F1: 0.8208 ± 0.0090
+----------
+
+Training on subject 6
+Subject: 6 | Run: 1 | Time: 4.3 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6905
+Subject: 6 | Run: 2 | Time: 4.3 min | Acc: 0.7153 | Kappa: 0.6204 | F1: 0.7158
+Early stopping at epoch 465 for subject 6, run 3
+Subject: 6 | Run: 3 | Time: 4.0 min | Acc: 0.6910 | Kappa: 0.5880 | F1: 0.6914
+Subject: 6 | Run: 4 | Time: 4.3 min | Acc: 0.7049 | Kappa: 0.6065 | F1: 0.7048
+Subject: 6 | Run: 5 | Time: 4.3 min | Acc: 0.6979 | Kappa: 0.5972 | F1: 0.6996
+Subject: 6 | Run: 6 | Time: 4.3 min | Acc: 0.7153 | Kappa: 0.6204 | F1: 0.7125
+Early stopping at epoch 452 for subject 6, run 7
+Subject: 6 | Run: 7 | Time: 3.9 min | Acc: 0.7083 | Kappa: 0.6111 | F1: 0.7095
+Early stopping at epoch 473 for subject 6, run 8
+Subject: 6 | Run: 8 | Time: 4.1 min | Acc: 0.7049 | Kappa: 0.6065 | F1: 0.7047
+Early stopping at epoch 482 for subject 6, run 9
+Subject: 6 | Run: 9 | Time: 4.2 min | Acc: 0.7292 | Kappa: 0.6389 | F1: 0.7295
+Early stopping at epoch 451 for subject 6, run 10
+Subject: 6 | Run: 10 | Time: 3.9 min | Acc: 0.7257 | Kappa: 0.6343 | F1: 0.7261
+----------
+Subject: 6 | Best Run: 9 | Time: 41.7 min
+Best Acc: 0.7292 | Avg Acc: 0.7076 ± 0.0136
+Best Kappa: 0.6389 | Avg Kappa: 0.6102 ± 0.0181
+Best F1: 0.7295 | Avg F1: 0.7084 ± 0.0124
+----------
+
+Training on subject 7
+Subject: 7 | Run: 1 | Time: 4.3 min | Acc: 0.9410 | Kappa: 0.9213 | F1: 0.9409
+Subject: 7 | Run: 2 | Time: 4.3 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9548
+Subject: 7 | Run: 3 | Time: 4.3 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9585
+Early stopping at epoch 451 for subject 7, run 4
+Subject: 7 | Run: 4 | Time: 3.9 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9549
+Subject: 7 | Run: 5 | Time: 4.3 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9550
+Subject: 7 | Run: 6 | Time: 4.3 min | Acc: 0.9618 | Kappa: 0.9491 | F1: 0.9619
+Subject: 7 | Run: 7 | Time: 4.3 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9584
+Subject: 7 | Run: 8 | Time: 4.3 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9584
+Early stopping at epoch 451 for subject 7, run 9
+Subject: 7 | Run: 9 | Time: 3.9 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9480
+Early stopping at epoch 451 for subject 7, run 10
+Subject: 7 | Run: 10 | Time: 3.9 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9550
+----------
+Subject: 7 | Best Run: 6 | Time: 42.0 min
+Best Acc: 0.9618 | Avg Acc: 0.9545 ± 0.0057
+Best Kappa: 0.9491 | Avg Kappa: 0.9394 ± 0.0076
+Best F1: 0.9619 | Avg F1: 0.9546 ± 0.0057
+----------
+
+Training on subject 8
+Subject: 8 | Run: 1 | Time: 4.4 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8706
+Subject: 8 | Run: 2 | Time: 4.3 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8909
+Subject: 8 | Run: 3 | Time: 4.3 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9075
+Subject: 8 | Run: 4 | Time: 4.3 min | Acc: 0.9132 | Kappa: 0.8843 | F1: 0.9128
+Early stopping at epoch 451 for subject 8, run 5
+Subject: 8 | Run: 5 | Time: 3.9 min | Acc: 0.9201 | Kappa: 0.8935 | F1: 0.9196
+Early stopping at epoch 451 for subject 8, run 6
+Subject: 8 | Run: 6 | Time: 3.9 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9092
+Early stopping at epoch 454 for subject 8, run 7
+Subject: 8 | Run: 7 | Time: 3.9 min | Acc: 0.9201 | Kappa: 0.8935 | F1: 0.9183
+Early stopping at epoch 456 for subject 8, run 8
+Subject: 8 | Run: 8 | Time: 3.9 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9083
+Early stopping at epoch 453 for subject 8, run 9
+Subject: 8 | Run: 9 | Time: 3.9 min | Acc: 0.9132 | Kappa: 0.8843 | F1: 0.9118
+Early stopping at epoch 451 for subject 8, run 10
+Subject: 8 | Run: 10 | Time: 3.9 min | Acc: 0.9097 | Kappa: 0.8796 | F1: 0.9088
+----------
+Subject: 8 | Best Run: 5 | Time: 40.8 min
+Best Acc: 0.9201 | Avg Acc: 0.9069 ± 0.0139
+Best Kappa: 0.8935 | Avg Kappa: 0.8759 ± 0.0185
+Best F1: 0.9196 | Avg F1: 0.9058 ± 0.0139
+----------
+
+Training on subject 9
+Subject: 9 | Run: 1 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8858
+Early stopping at epoch 481 for subject 9, run 2
+Subject: 9 | Run: 2 | Time: 4.2 min | Acc: 0.8889 | Kappa: 0.8519 | F1: 0.8893
+Subject: 9 | Run: 3 | Time: 4.3 min | Acc: 0.8889 | Kappa: 0.8519 | F1: 0.8891
+Subject: 9 | Run: 4 | Time: 4.3 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8925
+Early stopping at epoch 487 for subject 9, run 5
+Subject: 9 | Run: 5 | Time: 4.4 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8743
+Subject: 9 | Run: 6 | Time: 7.2 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8733
+Subject: 9 | Run: 7 | Time: 8.5 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8758
+Early stopping at epoch 467 for subject 9, run 8
+Subject: 9 | Run: 8 | Time: 8.1 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8789
+Early stopping at epoch 454 for subject 9, run 9
+Subject: 9 | Run: 9 | Time: 7.9 min | Acc: 0.8646 | Kappa: 0.8194 | F1: 0.8652
+Early stopping at epoch 471 for subject 9, run 10
+Subject: 9 | Run: 10 | Time: 8.2 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8722
+----------
+Subject: 9 | Best Run: 4 | Time: 61.6 min
+Best Acc: 0.8924 | Avg Acc: 0.8795 ± 0.0085
+Best Kappa: 0.8565 | Avg Kappa: 0.8394 ± 0.0113
+Best F1: 0.8925 | Avg F1: 0.8796 ± 0.0086
+----------
+
+Training completed in 8.2 hours.
+📊 Evaluating model GCWNet, dataset BCI2a ...
+Subject: 1   best_run: 4   acc: 0.9410   kappa: 0.9213   f1: 0.9410   avg_acc: 0.9240 ± 0.0107   avg_kappa: 0.8986 ± 0.0143   avg_f1: 0.9238 ± 0.0107
+Subject: 2   best_run: 10   acc: 0.6910   kappa: 0.5880   f1: 0.6898   avg_acc: 0.6712 ± 0.0112   avg_kappa: 0.5616 ± 0.0149   avg_f1: 0.6704 ± 0.0140
+Subject: 3   best_run: 3   acc: 0.9549   kappa: 0.9398   f1: 0.9548   avg_acc: 0.9368 ± 0.0110   avg_kappa: 0.9157 ± 0.0146   avg_f1: 0.9368 ± 0.0108
+Subject: 4   best_run: 5   acc: 0.8819   kappa: 0.8426   f1: 0.8818   avg_acc: 0.8628 ± 0.0143   avg_kappa: 0.8171 ± 0.0191   avg_f1: 0.8627 ± 0.0142
+Subject: 5   best_run: 6   acc: 0.8403   kappa: 0.7870   f1: 0.8393   avg_acc: 0.8219 ± 0.0087   avg_kappa: 0.7625 ± 0.0115   avg_f1: 0.8208 ± 0.0090
+Subject: 6   best_run: 9   acc: 0.7292   kappa: 0.6389   f1: 0.7295   avg_acc: 0.7076 ± 0.0136   avg_kappa: 0.6102 ± 0.0181   avg_f1: 0.7084 ± 0.0124
+Subject: 7   best_run: 6   acc: 0.9618   kappa: 0.9491   f1: 0.9619   avg_acc: 0.9545 ± 0.0057   avg_kappa: 0.9394 ± 0.0076   avg_f1: 0.9546 ± 0.0057
+Subject: 8   best_run: 5   acc: 0.9201   kappa: 0.8935   f1: 0.9196   avg_acc: 0.9069 ± 0.0139   avg_kappa: 0.8759 ± 0.0185   avg_f1: 0.9058 ± 0.0139
+Subject: 9   best_run: 4   acc: 0.8924   kappa: 0.8565   f1: 0.8925   avg_acc: 0.8795 ± 0.0085   avg_kappa: 0.8394 ± 0.0113   avg_f1: 0.8796 ± 0.0086
+
+Average of 9 subjects - best runs:
+Accuracy = 0.8681   Kappa = 0.8241   F1 Score = 0.8678
+Average of 9 subjects x 10 runs:
+Accuracy = 0.8517   Kappa = 0.8023   F1 Score = 0.8514
+
+
+Training on subject 1
+Subject: 1 | Run: 1 | Time: 4.4 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8705
+Subject: 1 | Run: 2 | Time: 4.4 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8850
+Subject: 1 | Run: 3 | Time: 4.4 min | Acc: 0.9167 | Kappa: 0.8889 | F1: 0.9165
+Subject: 1 | Run: 4 | Time: 4.4 min | Acc: 0.9306 | Kappa: 0.9074 | F1: 0.9304
+Subject: 1 | Run: 5 | Time: 4.4 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9340
+Subject: 1 | Run: 6 | Time: 4.0 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9335
+Subject: 1 | Run: 7 | Time: 4.3 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9375
+Subject: 1 | Run: 8 | Time: 4.0 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9445
+Subject: 1 | Run: 9 | Time: 3.9 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9340
+Subject: 1 | Run: 10 | Time: 3.9 min | Acc: 0.9132 | Kappa: 0.8843 | F1: 0.9127
+----------
+Subject: 1 | Best Run: 8 | Time: 42.1 min
+Best Acc: 0.9444 | Avg Acc: 0.9201 ± 0.0228
+Best Kappa: 0.9259 | Avg Kappa: 0.8935 ± 0.0304
+Best F1: 0.9445 | Avg F1: 0.9198 ± 0.0231
+----------
+
+Training on subject 2
+Subject: 2 | Run: 1 | Time: 4.3 min | Acc: 0.7049 | Kappa: 0.6065 | F1: 0.7080
+Subject: 2 | Run: 2 | Time: 4.3 min | Acc: 0.7083 | Kappa: 0.6111 | F1: 0.7088
+Subject: 2 | Run: 3 | Time: 4.3 min | Acc: 0.7257 | Kappa: 0.6343 | F1: 0.7260
+Subject: 2 | Run: 4 | Time: 4.3 min | Acc: 0.7431 | Kappa: 0.6574 | F1: 0.7407
+Subject: 2 | Run: 5 | Time: 3.9 min | Acc: 0.7153 | Kappa: 0.6204 | F1: 0.7200
+Subject: 2 | Run: 6 | Time: 4.3 min | Acc: 0.7188 | Kappa: 0.6250 | F1: 0.7211
+Subject: 2 | Run: 7 | Time: 4.3 min | Acc: 0.7292 | Kappa: 0.6389 | F1: 0.7294
+Subject: 2 | Run: 8 | Time: 4.0 min | Acc: 0.7292 | Kappa: 0.6389 | F1: 0.7274
+Subject: 2 | Run: 9 | Time: 3.9 min | Acc: 0.7292 | Kappa: 0.6389 | F1: 0.7303
+Subject: 2 | Run: 10 | Time: 3.9 min | Acc: 0.7396 | Kappa: 0.6528 | F1: 0.7416
+----------
+Subject: 2 | Best Run: 4 | Time: 41.6 min
+Best Acc: 0.7431 | Avg Acc: 0.7243 ± 0.0118
+Best Kappa: 0.6574 | Avg Kappa: 0.6324 ± 0.0158
+Best F1: 0.7407 | Avg F1: 0.7253 ± 0.0108
+----------
+
+Training on subject 3
+Subject: 3 | Run: 1 | Time: 4.3 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9481
+Subject: 3 | Run: 2 | Time: 4.3 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9582
+Subject: 3 | Run: 3 | Time: 4.3 min | Acc: 0.9583 | Kappa: 0.9444 | F1: 0.9583
+Subject: 3 | Run: 4 | Time: 4.3 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9476
+Subject: 3 | Run: 5 | Time: 4.3 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9514
+Subject: 3 | Run: 6 | Time: 3.9 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9481
+Subject: 3 | Run: 7 | Time: 3.9 min | Acc: 0.9549 | Kappa: 0.9398 | F1: 0.9548
+Subject: 3 | Run: 8 | Time: 4.3 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9514
+Subject: 3 | Run: 9 | Time: 4.3 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9342
+Subject: 3 | Run: 10 | Time: 3.9 min | Acc: 0.9410 | Kappa: 0.9213 | F1: 0.9410
+----------
+Subject: 3 | Best Run: 2 | Time: 41.9 min
+Best Acc: 0.9583 | Avg Acc: 0.9493 ± 0.0071
+Best Kappa: 0.9444 | Avg Kappa: 0.9324 ± 0.0095
+Best F1: 0.9582 | Avg F1: 0.9493 ± 0.0071
+----------
+
+Training on subject 4
+Subject: 4 | Run: 1 | Time: 4.3 min | Acc: 0.7951 | Kappa: 0.7269 | F1: 0.7944
+Subject: 4 | Run: 2 | Time: 4.3 min | Acc: 0.8576 | Kappa: 0.8102 | F1: 0.8580
+Subject: 4 | Run: 3 | Time: 4.3 min | Acc: 0.8542 | Kappa: 0.8056 | F1: 0.8541
+Subject: 4 | Run: 4 | Time: 4.3 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8748
+Subject: 4 | Run: 5 | Time: 4.2 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8717
+Subject: 4 | Run: 6 | Time: 4.3 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8788
+Subject: 4 | Run: 7 | Time: 4.0 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8719
+Subject: 4 | Run: 8 | Time: 4.0 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8747
+Subject: 4 | Run: 9 | Time: 3.9 min | Acc: 0.8681 | Kappa: 0.8241 | F1: 0.8677
+Subject: 4 | Run: 10 | Time: 4.3 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8848
+----------
+Subject: 4 | Best Run: 10 | Time: 42.0 min
+Best Acc: 0.8854 | Avg Acc: 0.8632 ± 0.0243
+Best Kappa: 0.8472 | Avg Kappa: 0.8176 ± 0.0324
+Best F1: 0.8848 | Avg F1: 0.8631 ± 0.0245
+----------
+
+Training on subject 5
+Subject: 5 | Run: 1 | Time: 4.3 min | Acc: 0.8056 | Kappa: 0.7407 | F1: 0.8046
+Subject: 5 | Run: 2 | Time: 4.2 min | Acc: 0.8194 | Kappa: 0.7593 | F1: 0.8196
+Subject: 5 | Run: 3 | Time: 4.3 min | Acc: 0.8368 | Kappa: 0.7824 | F1: 0.8354
+Subject: 5 | Run: 4 | Time: 3.9 min | Acc: 0.8368 | Kappa: 0.7824 | F1: 0.8344
+Subject: 5 | Run: 5 | Time: 4.0 min | Acc: 0.8299 | Kappa: 0.7731 | F1: 0.8272
+Subject: 5 | Run: 6 | Time: 4.3 min | Acc: 0.8368 | Kappa: 0.7824 | F1: 0.8339
+Subject: 5 | Run: 7 | Time: 4.3 min | Acc: 0.8264 | Kappa: 0.7685 | F1: 0.8272
+Subject: 5 | Run: 8 | Time: 4.3 min | Acc: 0.8299 | Kappa: 0.7731 | F1: 0.8290
+Subject: 5 | Run: 9 | Time: 4.3 min | Acc: 0.8194 | Kappa: 0.7593 | F1: 0.8193
+Subject: 5 | Run: 10 | Time: 4.0 min | Acc: 0.8160 | Kappa: 0.7546 | F1: 0.8153
+----------
+Subject: 5 | Best Run: 3 | Time: 41.9 min
+Best Acc: 0.8368 | Avg Acc: 0.8257 ± 0.0099
+Best Kappa: 0.7824 | Avg Kappa: 0.7676 ± 0.0132
+Best F1: 0.8354 | Avg F1: 0.8246 ± 0.0093
+----------
+
+Training on subject 6
+Subject: 6 | Run: 1 | Time: 4.3 min | Acc: 0.6736 | Kappa: 0.5648 | F1: 0.6729
+Subject: 6 | Run: 2 | Time: 4.3 min | Acc: 0.7049 | Kappa: 0.6065 | F1: 0.7048
+Subject: 6 | Run: 3 | Time: 4.0 min | Acc: 0.6875 | Kappa: 0.5833 | F1: 0.6873
+Subject: 6 | Run: 4 | Time: 4.3 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6839
+Subject: 6 | Run: 5 | Time: 4.3 min | Acc: 0.6944 | Kappa: 0.5926 | F1: 0.6964
+Subject: 6 | Run: 6 | Time: 4.3 min | Acc: 0.6910 | Kappa: 0.5880 | F1: 0.6889
+Subject: 6 | Run: 7 | Time: 4.3 min | Acc: 0.6840 | Kappa: 0.5787 | F1: 0.6832
+Subject: 6 | Run: 8 | Time: 4.3 min | Acc: 0.6806 | Kappa: 0.5741 | F1: 0.6792
+Subject: 6 | Run: 9 | Time: 4.0 min | Acc: 0.6632 | Kappa: 0.5509 | F1: 0.6623
+Subject: 6 | Run: 10 | Time: 7.4 min | Acc: 0.6667 | Kappa: 0.5556 | F1: 0.6667
+----------
+Subject: 6 | Best Run: 2 | Time: 45.6 min
+Best Acc: 0.7049 | Avg Acc: 0.6830 ± 0.0120
+Best Kappa: 0.6065 | Avg Kappa: 0.5773 ± 0.0160
+Best F1: 0.7048 | Avg F1: 0.6826 ± 0.0123
+----------
+
+Training on subject 7
+Subject: 7 | Run: 1 | Time: 8.7 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9372
+Subject: 7 | Run: 2 | Time: 8.6 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9513
+Subject: 7 | Run: 3 | Time: 5.2 min | Acc: 0.9514 | Kappa: 0.9352 | F1: 0.9513
+Subject: 7 | Run: 4 | Time: 4.6 min | Acc: 0.9444 | Kappa: 0.9259 | F1: 0.9445
+Subject: 7 | Run: 5 | Time: 4.6 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9480
+Subject: 7 | Run: 6 | Time: 4.4 min | Acc: 0.9479 | Kappa: 0.9306 | F1: 0.9479
+Subject: 7 | Run: 7 | Time: 4.3 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9375
+Subject: 7 | Run: 8 | Time: 4.9 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9375
+Subject: 7 | Run: 9 | Time: 7.0 min | Acc: 0.9375 | Kappa: 0.9167 | F1: 0.9376
+Subject: 7 | Run: 10 | Time: 7.8 min | Acc: 0.9340 | Kappa: 0.9120 | F1: 0.9340
+----------
+Subject: 7 | Best Run: 2 | Time: 60.1 min
+Best Acc: 0.9514 | Avg Acc: 0.9427 ± 0.0063
+Best Kappa: 0.9352 | Avg Kappa: 0.9236 ± 0.0083
+Best F1: 0.9513 | Avg F1: 0.9427 ± 0.0063
+----------
+
+Training on subject 8
+Subject: 8 | Run: 1 | Time: 8.6 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8751
+Subject: 8 | Run: 2 | Time: 5.0 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8738
+Subject: 8 | Run: 3 | Time: 4.6 min | Acc: 0.8819 | Kappa: 0.8426 | F1: 0.8824
+Subject: 8 | Run: 4 | Time: 4.8 min | Acc: 0.9062 | Kappa: 0.8750 | F1: 0.9058
+Subject: 8 | Run: 5 | Time: 3.9 min | Acc: 0.8993 | Kappa: 0.8657 | F1: 0.8991
+Subject: 8 | Run: 6 | Time: 4.3 min | Acc: 0.9028 | Kappa: 0.8704 | F1: 0.9009
+Subject: 8 | Run: 7 | Time: 4.3 min | Acc: 0.8889 | Kappa: 0.8519 | F1: 0.8847
+Subject: 8 | Run: 8 | Time: 4.1 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8892
+Subject: 8 | Run: 9 | Time: 3.9 min | Acc: 0.8924 | Kappa: 0.8565 | F1: 0.8894
+Subject: 8 | Run: 10 | Time: 3.9 min | Acc: 0.8854 | Kappa: 0.8472 | F1: 0.8829
+----------
+Subject: 8 | Best Run: 4 | Time: 47.3 min
+Best Acc: 0.9062 | Avg Acc: 0.8899 ± 0.0103
+Best Kappa: 0.8750 | Avg Kappa: 0.8532 ± 0.0137
+Best F1: 0.9058 | Avg F1: 0.8883 ± 0.0102
+----------
+
+Training on subject 9
+Subject: 9 | Run: 1 | Time: 4.3 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8790
+Subject: 9 | Run: 2 | Time: 4.3 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8754
+Subject: 9 | Run: 3 | Time: 5.7 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8714
+Subject: 9 | Run: 4 | Time: 7.8 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8723
+Subject: 9 | Run: 5 | Time: 7.4 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8726
+Subject: 9 | Run: 6 | Time: 8.7 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8748
+Subject: 9 | Run: 7 | Time: 8.6 min | Acc: 0.8715 | Kappa: 0.8287 | F1: 0.8711
+Subject: 9 | Run: 8 | Time: 5.5 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8749
+Subject: 9 | Run: 9 | Time: 4.9 min | Acc: 0.8785 | Kappa: 0.8380 | F1: 0.8788
+Subject: 9 | Run: 10 | Time: 4.7 min | Acc: 0.8750 | Kappa: 0.8333 | F1: 0.8753
+----------
+Subject: 9 | Best Run: 1 | Time: 62.0 min
+Best Acc: 0.8785 | Avg Acc: 0.8743 ± 0.0026
+Best Kappa: 0.8380 | Avg Kappa: 0.8324 ± 0.0035
+Best F1: 0.8790 | Avg F1: 0.8746 ± 0.0026
+----------
+
+Subject: 1   best_run: 8   acc: 0.9444   kappa: 0.9259   f1: 0.9445   avg_acc: 0.9201 ± 0.0228   avg_kappa: 0.8935 ± 0.0304   avg_f1: 0.9198 ± 0.0231
+Subject: 2   best_run: 4   acc: 0.7431   kappa: 0.6574   f1: 0.7407   avg_acc: 0.7243 ± 0.0118   avg_kappa: 0.6324 ± 0.0158   avg_f1: 0.7253 ± 0.0108
+Subject: 3   best_run: 2   acc: 0.9583   kappa: 0.9444   f1: 0.9582   avg_acc: 0.9493 ± 0.0071   avg_kappa: 0.9324 ± 0.0095   avg_f1: 0.9493 ± 0.0071
+Subject: 4   best_run: 10   acc: 0.8854   kappa: 0.8472   f1: 0.8848   avg_acc: 0.8632 ± 0.0243   avg_kappa: 0.8176 ± 0.0324   avg_f1: 0.8631 ± 0.0245
+Subject: 5   best_run: 3   acc: 0.8368   kappa: 0.7824   f1: 0.8354   avg_acc: 0.8257 ± 0.0099   avg_kappa: 0.7676 ± 0.0132   avg_f1: 0.8246 ± 0.0093
+Subject: 6   best_run: 2   acc: 0.7049   kappa: 0.6065   f1: 0.7048   avg_acc: 0.6830 ± 0.0120   avg_kappa: 0.5773 ± 0.0160   avg_f1: 0.6826 ± 0.0123
+Subject: 7   best_run: 2   acc: 0.9514   kappa: 0.9352   f1: 0.9513   avg_acc: 0.9427 ± 0.0063   avg_kappa: 0.9236 ± 0.0083   avg_f1: 0.9427 ± 0.0063
+Subject: 8   best_run: 4   acc: 0.9062   kappa: 0.8750   f1: 0.9058   avg_acc: 0.8899 ± 0.0103   avg_kappa: 0.8532 ± 0.0137   avg_f1: 0.8883 ± 0.0102
+Subject: 9   best_run: 1   acc: 0.8785   kappa: 0.8380   f1: 0.8790   avg_acc: 0.8743 ± 0.0026   avg_kappa: 0.8324 ± 0.0035   avg_f1: 0.8746 ± 0.0026
+Average of 9 subjects - best runs:
+Accuracy = 0.8677   Kappa = 0.8236   F1 Score = 0.8672
+Average of 9 subjects x 10 runs:
+Accuracy = 0.8525   Kappa = 0.8033   F1 Score = 0.8523
