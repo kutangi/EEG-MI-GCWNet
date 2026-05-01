@@ -119,9 +119,9 @@ If you use this repository in your research, please cite the corresponding paper
 ```bibtex
 @article{gcwnet,
   title={Channel-Temporal Separation for EEG Signal Extraction and Classification in Motor Imagery Tasks},
-  author={Author information to be added},
-  journal={To be added},
-  year={To be added}
+  author={Yingjie Yang, Xiu Zhang, Xin Zhang, Lihua Zhang, Jiaoying Huang},
+  journal={Expert Systems With Applications},
+  year={2026}
 }
 ```
 
